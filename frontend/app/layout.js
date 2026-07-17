@@ -1,6 +1,6 @@
-import { Space_Grotesk, Inter, IBM_Plex_Mono } from "next/font/google";
-import "./globals.css";
 import { AuthProvider } from "@/context/AuthContext";
+import { IBM_Plex_Mono, Inter, Space_Grotesk } from "next/font/google";
+import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -21,13 +21,17 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata = {
-  title: "Drafted — Project Management",
+  title: "Amidos — Project Management",
   description: "A calm, structured way to plan projects and track tasks.",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${inter.variable} ${plexMono.variable}`}>
+    <html
+      lang="en"
+      className={`dark ${spaceGrotesk.variable} ${inter.variable} ${plexMono.variable}`}
+      style={{ colorScheme: "dark" }}
+    >
       <body>
         <AuthProvider>{children}</AuthProvider>
       </body>

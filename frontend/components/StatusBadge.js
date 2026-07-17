@@ -1,7 +1,7 @@
 const CONFIG = {
-  todo: { label: "To Do", classes: "bg-slate2-light text-slate2 border-slate2/30" },
-  in_progress: { label: "In Progress", classes: "bg-amber-light text-amber border-amber/40" },
-  completed: { label: "Completed", classes: "bg-teal-light text-teal border-teal/40" },
+  todo: { label: "To Do", classes: "bg-slate2/10 text-slate2 border-slate2/30" },
+  in_progress: { label: "In Progress", classes: "bg-amber/15 text-amber border-amber/40 shadow-[0_0_12px_-4px_rgba(242,169,59,0.6)]" },
+  completed: { label: "Completed", classes: "bg-teal/15 text-teal border-teal/40 shadow-[0_0_12px_-4px_rgba(62,207,192,0.6)]" },
 };
 
 export default function StatusBadge({ status }) {

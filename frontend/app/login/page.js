@@ -1,11 +1,11 @@
 "use client";
 
-import { useState } from "react";
+import Button from "@/components/Button";
+import Field from "@/components/Field";
+import { useAuth } from "@/context/AuthContext";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useAuth } from "@/context/AuthContext";
-import Field from "@/components/Field";
-import Button from "@/components/Button";
+import { useState } from "react";
 
 export default function LoginPage() {
   const { login } = useAuth();
@@ -30,10 +30,10 @@ export default function LoginPage() {
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-blueprint px-4">
-      <div className="crosshair-corners w-full max-w-sm rounded-lg border border-line bg-paper p-8 text-ink shadow-sm">
+      <div className="crosshair-corners w-full max-w-sm rounded-lg border border-line bg-surface p-8 text-ink shadow-glow">
         <div className="mb-8">
-          <span className="mb-3 flex h-9 w-9 items-center justify-center rounded-sm border-2 border-ink font-display text-sm font-bold">
-            D
+          <span className="mb-3 flex h-9 w-9 items-center justify-center rounded-sm bg-amber font-display text-sm font-bold text-paper shadow-[0_0_16px_-4px_rgba(242,169,59,0.8)]">
+            A
           </span>
           <h1 className="font-display text-2xl font-semibold">Welcome back</h1>
           <p className="mt-1 text-sm text-slate2">Sign in to pick up where you left off.</p>
@@ -46,7 +46,7 @@ export default function LoginPage() {
               required
               value={form.email}
               onChange={(e) => setForm({ ...form, email: e.target.value })}
-              className="w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none focus:border-ink"
+              className="w-full rounded-md border border-line bg-paper2 px-3 py-2 text-sm text-ink outline-none placeholder:text-slate2/50 focus:border-amber"
               placeholder="you@company.com"
             />
           </Field>
@@ -56,7 +56,7 @@ export default function LoginPage() {
               required
               value={form.password}
               onChange={(e) => setForm({ ...form, password: e.target.value })}
-              className="w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none focus:border-ink"
+              className="w-full rounded-md border border-line bg-paper2 px-3 py-2 text-sm text-ink outline-none placeholder:text-slate2/50 focus:border-amber"
               placeholder="••••••••"
             />
           </Field>

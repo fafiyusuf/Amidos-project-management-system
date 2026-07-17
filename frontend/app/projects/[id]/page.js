@@ -139,12 +139,12 @@ function ProjectDetailContent() {
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Search tasks…"
-                className="w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none focus:border-ink sm:w-64"
+                className="w-full rounded-md border border-line bg-paper2 px-3 py-2 text-sm text-ink outline-none placeholder:text-slate2/50 focus:border-amber sm:w-64"
               />
               <select
                 value={statusFilter}
                 onChange={(e) => setStatusFilter(e.target.value)}
-                className="w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none focus:border-ink sm:w-48"
+                className="w-full rounded-md border border-line bg-paper2 px-3 py-2 text-sm text-ink outline-none placeholder:text-slate2/50 focus:border-amber sm:w-48"
               >
                 <option value="all">All statuses</option>
                 <option value="todo">To Do</option>
@@ -160,7 +160,7 @@ function ProjectDetailContent() {
             )}
 
             {tasks.length === 0 ? (
-              <div className="crosshair-corners rounded-lg border border-dashed border-line bg-white/50 py-16 text-center">
+              <div className="crosshair-corners rounded-lg border border-dashed border-line bg-surface/40 py-16 text-center">
                 <p className="mb-3 text-sm text-slate2">No tasks yet. Break this project down into steps.</p>
                 <Button variant="accent" onClick={() => setModalOpen(true)}>
                   + New task

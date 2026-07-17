@@ -10,11 +10,11 @@ export default function TaskCard({ task, onEdit, onDelete, onStatusChange }) {
   const overdue = task.dueDate && task.status !== "completed" && new Date(task.dueDate) < new Date().setHours(0, 0, 0, 0);
 
   return (
-    <div className="group rounded-md border border-line bg-white p-3.5 shadow-sm transition-shadow hover:shadow-md">
+    <div className="group rounded-md border border-line bg-surface p-3.5 shadow-card transition-all hover:border-amber/30 hover:shadow-glow">
       <div className="mb-2 flex items-start justify-between gap-2">
         <button
           onClick={() => onEdit(task)}
-          className="text-left text-sm font-medium text-ink hover:underline"
+          className="text-left text-sm font-medium text-ink hover:text-amber hover:underline"
         >
           {task.title}
         </button>
@@ -22,7 +22,7 @@ export default function TaskCard({ task, onEdit, onDelete, onStatusChange }) {
           <button
             onClick={() => onEdit(task)}
             aria-label={`Edit ${task.title}`}
-            className="rounded p-1 text-slate2 hover:bg-ink/5 hover:text-ink"
+            className="rounded p-1 text-slate2 hover:bg-white/10 hover:text-ink"
           >
             ✎
           </button>

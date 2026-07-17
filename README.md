@@ -1,4 +1,4 @@
-# Drafted — Project Management System
+# Amidos — Project Management System
 
 A full-stack project & task manager built for the assessment brief: Next.js frontend,
 Express REST API backend, Neon (serverless Postgres) database, JWT authentication.
@@ -62,6 +62,7 @@ Install dependencies and run the schema migration once against your Neon databas
 ```bash
 npm install
 npm run migrate     # creates users, projects, tasks tables
+npm run seed        # loads sample users, projects, and tasks for local dev
 npm run dev          # starts the API on http://localhost:5000
 ```
 
@@ -88,6 +89,8 @@ npm run dev          # starts Next.js on http://localhost:3000
 
 Open `http://localhost:3000` — you'll be redirected to `/login`. Register a new
 account to get started.
+
+Seeded demo accounts use the password `Password123!`.
 
 ---
 

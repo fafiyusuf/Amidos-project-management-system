@@ -90,7 +90,7 @@ function DashboardContent() {
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Search projects by name or description…"
-            className="w-full max-w-sm rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none focus:border-ink sm:w-80"
+            className="w-full max-w-sm rounded-md border border-line bg-paper2 px-3 py-2 text-sm text-ink outline-none placeholder:text-slate2/50 focus:border-amber sm:w-80"
           />
         </div>
 
@@ -103,7 +103,7 @@ function DashboardContent() {
         {loading ? (
           <div className="py-20 text-center font-mono text-sm text-slate2">Loading projects…</div>
         ) : filtered.length === 0 ? (
-          <div className="crosshair-corners rounded-lg border border-dashed border-line bg-white/50 py-16 text-center">
+          <div className="crosshair-corners rounded-lg border border-dashed border-line bg-surface/40 py-16 text-center">
             <p className="mb-3 text-sm text-slate2">
               {projects.length === 0
                 ? "No projects yet. Start by creating your first one."

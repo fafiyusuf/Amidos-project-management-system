@@ -41,7 +41,7 @@ export default function ProjectModal({ open, onClose, onSubmit, initial }) {
             maxLength={150}
             value={form.name}
             onChange={(e) => setForm({ ...form, name: e.target.value })}
-            className="w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none focus:border-ink"
+            className="w-full rounded-md border border-line bg-paper2 px-3 py-2 text-sm text-ink outline-none placeholder:text-slate2/50 focus:border-amber"
             placeholder="Warehouse Route Optimization"
           />
         </Field>
@@ -51,7 +51,7 @@ export default function ProjectModal({ open, onClose, onSubmit, initial }) {
             maxLength={5000}
             value={form.description}
             onChange={(e) => setForm({ ...form, description: e.target.value })}
-            className="w-full resize-none rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none focus:border-ink"
+            className="w-full resize-none rounded-md border border-line bg-paper2 px-3 py-2 text-sm text-ink outline-none placeholder:text-slate2/50 focus:border-amber"
             placeholder="A short summary of the goal and scope."
           />
         </Field>

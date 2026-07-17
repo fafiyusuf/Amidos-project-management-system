@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  darkMode: "class",
   content: [
     "./app/**/*.{js,jsx}",
     "./components/**/*.{js,jsx}",
@@ -7,23 +8,16 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: "#141B2E",
-        paper: "#FAF8F3",
-        paper2: "#F2EFE6",
-        line: "#DAD4C4",
-        amber: {
-          DEFAULT: "#E8871E",
-          light: "#FCE4C2",
-        },
-        teal: {
-          DEFAULT: "#2A8C82",
-          light: "#D7ECE9",
-        },
-        slate2: {
-          DEFAULT: "#5B6472",
-          light: "#E7E5DE",
-        },
-        rust: "#C1442D",
+        ink: "#ECF2FA",
+        paper: "#0A2036",
+        paper2: "#0F2C48",
+        surface: "#123A5C",
+        surfaceHover: "#16456C",
+        line: "#25507A",
+        amber: "#F2A93B",
+        teal: "#3ECFC0",
+        slate2: "#8FA8C4",
+        rust: "#FF6B52",
       },
       fontFamily: {
         display: ["var(--font-display)", "sans-serif"],
@@ -31,10 +25,14 @@ module.exports = {
         mono: ["var(--font-mono)", "monospace"],
       },
       backgroundImage: {
-        grid: "linear-gradient(to right, #00000008 1px, transparent 1px), linear-gradient(to bottom, #00000008 1px, transparent 1px)",
+        grid: "linear-gradient(to right, #ffffff0a 1px, transparent 1px), linear-gradient(to bottom, #ffffff0a 1px, transparent 1px)",
       },
       backgroundSize: {
-        grid: "24px 24px",
+        grid: "28px 28px",
+      },
+      boxShadow: {
+        glow: "0 0 0 1px rgba(242,169,59,0.15), 0 8px 24px -8px rgba(0,0,0,0.5)",
+        card: "0 1px 2px rgba(0,0,0,0.3), 0 8px 20px -12px rgba(0,0,0,0.6)",
       },
     },
   },

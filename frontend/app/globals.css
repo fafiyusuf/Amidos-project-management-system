@@ -8,10 +8,15 @@
   --font-mono: var(--font-plex-mono);
 }
 
+html {
+  color-scheme: dark;
+}
+
 html,
 body {
-  background-color: #faf8f3;
-  color: #141b2e;
+  min-height: 100%;
+  background-color: #0a2036;
+  color: #ecf2fa;
 }
 
 body {
@@ -30,6 +35,7 @@ body {
   width: 9px;
   height: 9px;
   pointer-events: none;
+  opacity: 0.8;
 }
 .crosshair-corners::before {
   top: -1px;
@@ -45,15 +51,16 @@ body {
 }
 
 .bg-blueprint {
-  background-color: #faf8f3;
-  background-image: linear-gradient(to right, #141b2e0a 1px, transparent 1px),
-    linear-gradient(to bottom, #141b2e0a 1px, transparent 1px);
-  background-size: 28px 28px;
+  background-color: #0a2036;
+  background-image: radial-gradient(circle at 15% 0%, #123a5c66 0%, transparent 45%),
+    linear-gradient(to right, #ffffff0d 1px, transparent 1px),
+    linear-gradient(to bottom, #ffffff0d 1px, transparent 1px);
+  background-size: 100% 100%, 28px 28px, 28px 28px;
 }
 
 /* focus visibility */
 :focus-visible {
-  outline: 2px solid #e8871e;
+  outline: 2px solid #f2a93b;
   outline-offset: 2px;
 }
 
@@ -71,7 +78,7 @@ body {
   height: 10px;
 }
 ::-webkit-scrollbar-thumb {
-  background: #dad4c4;
+  background: #25507a;
   border-radius: 6px;
 }
 ::-webkit-scrollbar-track {

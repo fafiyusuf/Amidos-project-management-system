@@ -1,7 +1,8 @@
 const VARIANTS = {
   primary: "bg-ink text-paper hover:bg-ink/90 border border-ink",
-  accent: "bg-amber text-white hover:bg-amber/90 border border-amber",
-  ghost: "bg-transparent text-ink hover:bg-ink/5 border border-line",
+  accent:
+    "bg-amber text-paper hover:bg-amber/90 border border-amber shadow-[0_0_20px_-6px_rgba(242,169,59,0.7)]",
+  ghost: "bg-transparent text-ink hover:bg-white/5 border border-line",
   danger: "bg-transparent text-rust hover:bg-rust/10 border border-rust/40",
 };
 

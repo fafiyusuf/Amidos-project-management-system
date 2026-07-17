@@ -52,7 +52,7 @@ export default function TaskModal({ open, onClose, onSubmit, initial }) {
             maxLength={200}
             value={form.title}
             onChange={(e) => setForm({ ...form, title: e.target.value })}
-            className="w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none focus:border-ink"
+            className="w-full rounded-md border border-line bg-paper2 px-3 py-2 text-sm text-ink outline-none placeholder:text-slate2/50 focus:border-amber"
             placeholder="Set up webhook signature verification"
           />
         </Field>
@@ -62,7 +62,7 @@ export default function TaskModal({ open, onClose, onSubmit, initial }) {
             maxLength={5000}
             value={form.description}
             onChange={(e) => setForm({ ...form, description: e.target.value })}
-            className="w-full resize-none rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none focus:border-ink"
+            className="w-full resize-none rounded-md border border-line bg-paper2 px-3 py-2 text-sm text-ink outline-none placeholder:text-slate2/50 focus:border-amber"
           />
         </Field>
         <div className="grid grid-cols-2 gap-3">
@@ -70,7 +70,7 @@ export default function TaskModal({ open, onClose, onSubmit, initial }) {
             <select
               value={form.status}
               onChange={(e) => setForm({ ...form, status: e.target.value })}
-              className="w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none focus:border-ink"
+              className="w-full rounded-md border border-line bg-paper2 px-3 py-2 text-sm text-ink outline-none placeholder:text-slate2/50 focus:border-amber"
             >
               {STATUS_OPTIONS.map((opt) => (
                 <option key={opt.value} value={opt.value}>
@@ -84,7 +84,7 @@ export default function TaskModal({ open, onClose, onSubmit, initial }) {
               type="date"
               value={form.dueDate}
               onChange={(e) => setForm({ ...form, dueDate: e.target.value })}
-              className="w-full rounded-md border border-line bg-white px-3 py-2 text-sm text-ink outline-none focus:border-ink"
+              className="w-full rounded-md border border-line bg-paper2 px-3 py-2 text-sm text-ink outline-none placeholder:text-slate2/50 focus:border-amber"
             />
           </Field>
         </div>
