@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: var(--font-space-grotesk);
+  --font-body: var(--font-inter);
+  --font-mono: var(--font-plex-mono);
+}
+
+html,
+body {
+  background-color: #faf8f3;
+  color: #141b2e;
+}
+
+body {
+  font-family: var(--font-body), sans-serif;
+}
+
+/* Corner registration marks -- the recurring "drafting sheet" signature
+   used on cards throughout the app. */
+.crosshair-corners {
+  position: relative;
+}
+.crosshair-corners::before,
+.crosshair-corners::after {
+  content: "";
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  pointer-events: none;
+}
+.crosshair-corners::before {
+  top: -1px;
+  left: -1px;
+  border-top: 1.5px solid currentColor;
+  border-left: 1.5px solid currentColor;
+}
+.crosshair-corners::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 1.5px solid currentColor;
+  border-right: 1.5px solid currentColor;
+}
+
+.bg-blueprint {
+  background-color: #faf8f3;
+  background-image: linear-gradient(to right, #141b2e0a 1px, transparent 1px),
+    linear-gradient(to bottom, #141b2e0a 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* focus visibility */
+:focus-visible {
+  outline: 2px solid #e8871e;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #dad4c4;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
